@@ -33,3 +33,18 @@
 @import url("results/apply-fix.css");
 /* Upgrade layer */
 @import url("upgrade.css");
+
+/* Premium visual refresh */
+@import url("professional.css");
+
+/* Luxury editorial art direction */
+@import url("luxury.css");
+
+/* Calm nature-inspired comfort theme */
+@import url("comfort.css");
+
+/* Refined luxury palette — preserves the calm nature direction */
+@import url("luxury-palette.css");
+
+/* Apple-inspired system palette — final color layer */
+@import url("apple-palette.css");
