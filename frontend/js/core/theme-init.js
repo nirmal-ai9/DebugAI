@@ -9,13 +9,13 @@
   }
 
   if (theme !== "dark" && theme !== "light") {
-    theme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+    theme = "light";
   }
 
   document.documentElement.setAttribute("data-theme", theme);
 
   // Set Chrome's supported page/browser UI color.
-  const color = theme === "dark" ? "#050a07" : "#f3f7fb";
+  const color = theme === "dark" ? "#17231d" : "#f6f8f3";
   let meta = document.querySelector('meta[name="theme-color"]');
 
   if (!meta) {
