@@ -36,7 +36,7 @@
   <meta property="og:image:height" content="512" />
   <meta property="og:image:alt" content="DebugAI logo" />
 
-  <meta name="theme-color" content="#f5f2e9" />
+  <meta name="theme-color" content="#080d18" />
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" href="logo/favicon.ico" sizes="any" />
   <link rel="icon" href="logo/favicon-32x32.png" type="image/png" sizes="32x32" />
@@ -101,8 +101,9 @@
   <main id="main-content">
   <section class="hero">
     <div>
-      <p class="hero-eyebrow">diagnostic terminal · v2.0</p>
-      <h1 class="hero-heading glitch" data-text="Paste what broke. Get the fix, not a lecture.">Paste what broke. Get the fix, not a lecture.</h1>
+      <p class="hero-eyebrow"><span class="eyebrow-pulse"></span> THE DEVELOPER'S DEBUGGING CO-PILOT <span class="hero-version">V2.0</span></p>
+      <h1 class="hero-heading glitch" data-text="Bugs don't stand a chance.">Bugs don't <span>stand a chance.</span></h1>
+      <p class="hero-manifesto">LESS GUESSWORK. <strong>MORE SHIPPING.</strong></p>
   
       <p class="hero-sub">
         DebugAI doesn't run your code — it reads it. Give it what the code was supposed to do,
@@ -110,13 +111,20 @@
       </p>
   
       <div class="hero-actions">
-        <a class="hero-primary" href="#debug-tool">Debug something</a>
+        <a class="hero-primary" href="#debug-tool">Launch debugger <span aria-hidden="true">↗</span></a>
         <button type="button" id="theme-toggle-btn" class="hero-secondary">Light Mode</button>
-        <button type="button" id="rain-toggle-btn" class="hero-secondary">Stop Rain</button>
       </div>
     </div>
 
-    <div class="terminal bracket" aria-label="Debug session terminal">
+    <div class="hero-showcase">
+      <div class="hero-visual-label"><span>01 / INTELLIGENCE IN MOTION</span><span>LIVE DIAGNOSTIC PREVIEW</span></div>
+      <div class="showcase-image" aria-label="Quiet mountain lake at sunrise">
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1600&q=88" alt="Soft golden sunrise over a peaceful green mountain landscape" fetchpriority="high">
+        <div class="showcase-image-shade"></div>
+        <div class="showcase-caption"><span>A CALMER WAY TO DEBUG</span><strong>Find your flow.</strong></div>
+        <div class="showcase-index">DA / 001</div>
+      </div>
+      <div class="terminal bracket" aria-label="Debug session terminal">
       <div class="terminal-bar">
         <span class="terminal-dot"></span>
         <span class="terminal-dot"></span>
@@ -124,6 +132,7 @@
         <span class="terminal-bar-label">session.log</span>
       </div>
       <div class="terminal-body" id="demo"></div>
+      </div>
     </div>
   </section>
 
@@ -134,6 +143,12 @@
 
 
 
+
+  <section class="craft-band" aria-label="A little breathing room">
+    <div class="craft-heading"><span>TAKE A BREATH. THINK CLEARLY.</span><h2>Clear thoughts.<br><em>Better solutions.</em></h2><p>Good debugging starts with a little clarity. Take your time — DebugAI is here to help.</p></div>
+    <div class="craft-image craft-image--wide"><img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1400&q=88" alt="Sunlight filtering through a peaceful green forest" loading="lazy"><span>01 — FIND YOUR FOCUS</span></div>
+    <div class="craft-image craft-image--detail"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1000&q=88" alt="Gentle ocean waves meeting a quiet shore" loading="lazy"><span>02 — LET IDEAS FLOW</span></div>
+  </section>
 
   <section class="workspace" id="debug-tool" aria-labelledby="tool-title">
     <form class="debug-form" novalidate>
