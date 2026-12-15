@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
     function applyTheme(theme) {
       document.documentElement.setAttribute("data-theme", theme);
 
-      const color = theme === "dark" ? "#050a07" : "#f3f7fb";
+      const color = theme === "dark" ? "#17231d" : "#f6f8f3";
       let meta = document.querySelector('meta[name="theme-color"]');
 
       if (!meta) {
