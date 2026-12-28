@@ -1,0 +1,21 @@
+/* Summary strip */
+.summary-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    padding: var(--space-sm) var(--space-md);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+.summary-main {
+    margin-right: 0.4rem;
+    font: 700 0.95rem var(--font-code);
+    color: var(--text);
+}
+.summary-edits {
+    margin-left: auto;
+    font: 500 0.75rem var(--font-code);
+    color: var(--accent-green);
+}

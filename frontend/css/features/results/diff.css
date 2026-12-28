@@ -1,0 +1,61 @@
+/* Diff view */
+.code-diff {
+    max-height: 30rem;
+    overflow: auto;
+    padding: var(--space-sm) 0;
+    font: 0.85rem/1.7 var(--font-code);
+}
+.code-diff[hidden] {
+    display: none;
+}
+.diff-stat {
+    margin: 0 var(--space-sm) var(--space-xs);
+    font: 600 0.75rem var(--font-code);
+    color: var(--text-faint);
+}
+.diff-body {
+    min-width: max-content;
+}
+.diff-row {
+    display: flex;
+    padding-right: var(--space-sm);
+}
+.diff-no {
+    flex: none;
+    width: 3.2rem;
+    padding-right: 0.6rem;
+    text-align: right;
+    color: var(--text-faint);
+    user-select: none;
+}
+.diff-sign {
+    flex: none;
+    width: 1.2rem;
+    text-align: center;
+    user-select: none;
+}
+.diff-text {
+    white-space: pre;
+    color: var(--text);
+}
+.diff-add {
+    background: var(--accent-green-soft);
+    box-shadow: inset 2px 0 0 var(--accent-green);
+}
+.diff-add .diff-sign {
+    color: var(--accent-green);
+}
+.diff-del {
+    background: var(--accent-red-soft);
+    box-shadow: inset 2px 0 0 var(--accent-red);
+}
+.diff-del .diff-sign {
+    color: var(--accent-red);
+}
+.diff-gap {
+    padding: 0.15rem 0;
+    text-align: center;
+    font-size: 0.72rem;
+    color: var(--text-faint);
+    background: var(--bg);
+}

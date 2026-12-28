@@ -1,0 +1,14 @@
+/* Syntax tokens */
+.tok-c {
+    color: var(--text-faint);
+    font-style: italic;
+}
+.tok-s {
+    color: var(--accent-green);
+}
+.tok-n {
+    color: var(--accent-amber);
+}
+.tok-k {
+    color: var(--accent-cyan);
+}
