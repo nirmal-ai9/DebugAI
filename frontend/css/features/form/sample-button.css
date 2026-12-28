@@ -1,0 +1,21 @@
+/* Sample button */
+.tool-actions {
+    margin: 0 0 var(--space-sm);
+}
+.sample-btn {
+    padding: 0.35rem 0.8rem;
+    font: 500 0.75rem var(--font-code);
+    color: var(--accent-cyan);
+    background: var(--accent-cyan-soft);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    cursor: pointer;
+    transition: border-color var(--transition), box-shadow var(--transition);
+}
+.sample-btn:hover {
+    border-color: var(--accent-cyan);
+}
+.sample-btn:focus-visible {
+    outline: 2px solid var(--accent-cyan);
+    outline-offset: 2px;
+}
