@@ -1,0 +1,38 @@
+.nav {
+    background: rgba(9,11,16,.82);
+    border-bottom-color: rgba(235,226,210,.1);
+    backdrop-filter: blur(24px) saturate(140%);
+}
+.wordmark-glyph {
+    color: #c6a878;
+}
+.wordmark-text {
+    letter-spacing: -.055em;
+    font-size: 1.08rem;
+}
+.nav-link {
+    color: #aeb4be;
+}
+.nav-link:hover {
+    color: #fff;
+}
+.nav-cta {
+    background: #e8dfd0;
+    color: #11141a;
+    border: 1px solid #e8dfd0;
+    border-radius: 3px;
+    padding: .78rem 1.2rem;
+}
+.nav-cta:hover {
+    background: #c6a878;
+    border-color: #c6a878;
+    box-shadow: 0 8px 28px rgba(198,168,120,.18);
+}
+@media(max-width:560px) {
+    .nav-links {
+        gap: .55rem;
+    }
+    .nav-link {
+        font-size: .68rem;
+    }
+}

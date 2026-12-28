@@ -1,0 +1,29 @@
+:root {
+    --bg: #090b10;
+    --bg-raised: #10141c;
+    --surface: #121822;
+    --surface-2: #171f2b;
+    --text: #f4f1e9;
+    --text-dim: #a4aab5;
+    --accent-green: #c6a878;
+    --accent: #c6a878;
+    --border: rgba(235,226,210,.12);
+    --border-strong: rgba(235,226,210,.28);
+    --glow-green-sm: 0 0 24px rgba(198,168,120,.18);
+    --font-body: "Manrope",sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+    background: #090b10;
+}
+body {
+    background: radial-gradient(ellipse at 78% 5%,rgba(72,91,117,.16),transparent 34rem),radial-gradient(ellipse at 12% 38%,rgba(130,103,69,.08),transparent 35rem),#090b10;
+    color: var(--text);
+}
+#matrix-rain {
+    opacity: .035!important;
+}
+::selection {
+    background: rgba(198,168,120,.35);
+    color: #fff;
+}

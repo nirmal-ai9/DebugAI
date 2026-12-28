@@ -1,0 +1,25 @@
+.terminal {
+    position: relative;
+    width: min(88%,510px);
+    margin: -4.3rem 1.2rem 0 auto;
+    z-index: 2;
+    background: rgba(12,17,25,.94);
+    border: 1px solid rgba(220,210,194,.22);
+    box-shadow: 0 28px 90px rgba(0,0,0,.55);
+    backdrop-filter: blur(22px);
+}
+.terminal-bar {
+    border-bottom: 1px solid rgba(255,255,255,.1);
+}
+.terminal-bar-label {
+    color: #b8ad9c;
+}
+.terminal-body {
+    color: #d7dbe2;
+}
+@media(max-width:560px) {
+    .terminal {
+        width: 94%;
+        margin: -2.5rem auto 0;
+    }
+}

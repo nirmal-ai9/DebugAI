@@ -1,0 +1,27 @@
+.workspace {
+    max-width: 1240px;
+    border: 1px solid rgba(235,226,210,.14);
+    background: linear-gradient(145deg,rgba(22,29,40,.96),rgba(12,16,23,.98));
+    box-shadow: 0 35px 110px rgba(0,0,0,.3);
+}
+.tool-title {
+    color: #f3eee5;
+    letter-spacing: -.06em;
+}
+.wizard-step-num,
+.wizard-step-tab[aria-selected=true] .wizard-step-num {
+    background: #c6a878;
+    color: #10131a;
+}
+.wizard-step-tab[aria-selected=true] .wizard-step-name {
+    color: #e7d5b8;
+}
+.wizard-bar span {
+    background: #c6a878;
+}
+.wizard-question {
+    color: #f3eee5;
+}
+.wizard-help {
+    color: #9fa8b5;
+}
