@@ -1,0 +1,38 @@
+/* Card surface shared with the License and Privacy pages */
+.about-card,.legal-card {
+    padding: var(--space-md);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+}
+.about-card:hover,.legal-card:hover {
+    border-color: var(--border-strong);
+    box-shadow: var(--glow-green);
+}
+.about-card {
+    position: relative;
+}
+.about-card-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin-bottom: var(--space-xs);
+    background: var(--dot-color);
+    border-radius: 50%;
+}
+.about-card h3,.legal-card h3 {
+    color: var(--text);
+    font-size: 0.95rem;
+}
+.about-card h3 {
+    margin: 0 0 0.4rem;
+}
+.about-card p,.legal-card ul {
+    color: var(--text-dim);
+    font-size: 0.88rem;
+    line-height: 1.75;
+}
+.about-card p {
+    margin: 0;
+}
