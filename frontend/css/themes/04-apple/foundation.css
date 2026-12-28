@@ -1,0 +1,45 @@
+:root,
+[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f5f5f7;
+    --surface: #ffffff;
+    --surface-raised: #f0f0f2;
+    --border: #d2d2d7;
+    --border-strong: #b8b8bd;
+    --text: #1d1d1f;
+    --text-dim: #6e6e73;
+    --text-faint: #86868b;
+    --accent-green: #0071e3;
+    --accent-cyan: #2997ff;
+    --accent-amber: #bf8b2e;
+    --accent-red: #d94f4f;
+    --accent-green-soft: rgba(0,113,227,.09);
+    --accent-cyan-soft: rgba(41,151,255,.10);
+    --accent-amber-soft: rgba(191,139,46,.12);
+    --accent-red-soft: rgba(217,79,79,.10);
+    --glow-green: 0 14px 38px rgba(0,0,0,.07);
+    --glow-green-sm: 0 0 0 3px rgba(0,113,227,.13);
+    --glow-red: 0 0 0 3px rgba(217,79,79,.12);
+}
+html {
+    background: #f5f5f7;
+}
+body {
+    color: #1d1d1f;
+    background: radial-gradient(ellipse at 82% 0%,rgba(210,226,245,.42),transparent 36rem),radial-gradient(ellipse at 7% 42%,rgba(232,232,236,.55),transparent 32rem),#f5f5f7;
+}
+::selection {
+    background: rgba(0,113,227,.22);
+    color: #1d1d1f;
+}
+:focus-visible {
+    outline-color: #0071e3;
+}
+[data-theme="dark"] body {
+    color: #f5f5f7;
+    background: radial-gradient(ellipse at 80% 0%,rgba(10,80,150,.18),transparent 36rem),radial-gradient(ellipse at 8% 45%,rgba(75,75,85,.12),transparent 32rem),#000;
+}
+[data-theme="dark"] ::selection {
+    background: rgba(10,132,255,.38);
+    color: #fff;
+}

@@ -1,0 +1,75 @@
+.hero-eyebrow {
+    color: #0066cc;
+    background: rgba(0,113,227,.07);
+    border-color: rgba(0,113,227,.16);
+}
+.eyebrow-pulse {
+    background: #0071e3;
+    box-shadow: 0 0 0 5px rgba(0,113,227,.12);
+}
+.hero-version {
+    color: #0066cc;
+    background: #eaf3ff;
+    border-color: #d4e7ff;
+}
+.hero-heading {
+    color: #1d1d1f;
+}
+.hero-heading span {
+    color: #0071e3;
+    -webkit-text-fill-color: #0071e3;
+}
+.hero-manifesto {
+    color: #86868b;
+}
+.hero-manifesto strong {
+    color: #0071e3;
+}
+.hero-sub {
+    color: #6e6e73;
+}
+.hero-primary {
+    background: #0071e3;
+    border-color: #0071e3;
+    color: #fff;
+    box-shadow: 0 9px 22px rgba(0,113,227,.17);
+}
+.hero-primary:hover {
+    background: #0077ed;
+    border-color: #0077ed;
+}
+.hero-secondary {
+    color: #1d1d1f;
+    border-color: #d2d2d7;
+    background: rgba(255,255,255,.84);
+}
+.hero-secondary:hover {
+    color: #0071e3;
+    border-color: #0071e3;
+}
+.hero::before {
+    background: radial-gradient(ellipse,rgba(195,218,244,.30),transparent 70%);
+}
+[data-theme="dark"] .hero-eyebrow,
+[data-theme="dark"] .hero-version,
+[data-theme="dark"] .sample-btn {
+    background: #202024;
+    border-color: #38383d;
+    color: #64b5ff;
+}
+[data-theme="dark"] .hero-heading span,
+[data-theme="dark"] .craft-heading h2 em {
+    color: #2997ff;
+    -webkit-text-fill-color: #2997ff;
+}
+[data-theme="dark"] .hero-manifesto {
+    color: #8e8e93;
+}
+[data-theme="dark"] .hero-manifesto strong {
+    color: #64b5ff;
+}
+[data-theme="dark"] .hero-secondary {
+    background: rgba(44,44,48,.8);
+    border-color: #48484d;
+    color: #f5f5f7;
+}
