@@ -1,0 +1,44 @@
+/* Badges */
+.badges {
+    display: inline-flex;
+    gap: 0.4rem;
+    margin-left: auto;
+}
+.badge {
+    padding: 0.15rem 0.55rem;
+    font: 600 0.68rem var(--font-code);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+.badge--critical {
+    color: var(--accent-red);
+    background: var(--accent-red-soft);
+}
+.badge--high {
+    color: var(--accent-amber);
+    background: var(--accent-amber-soft);
+}
+.badge--medium {
+    color: var(--accent-cyan);
+    background: var(--accent-cyan-soft);
+}
+.badge--low {
+    color: var(--accent-green);
+    background: var(--accent-green-soft);
+}
+.badge--conf {
+    color: var(--text-dim);
+    border-color: var(--border);
+    text-transform: none;
+    letter-spacing: 0;
+}
+.also-list {
+    margin: 0;
+    padding-left: 1.2rem;
+    color: var(--text-dim);
+    font-size: 0.88rem;
+    line-height: 1.7;
+}

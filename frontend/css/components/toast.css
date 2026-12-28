@@ -1,0 +1,22 @@
+/* Toast */
+.toast {
+    position: fixed;
+    left: 50%;
+    bottom: 1.5rem;
+    z-index: 100;
+    padding: 0.6rem 1rem;
+    font: 500 0.8rem var(--font-code);
+    color: var(--text);
+    background: var(--surface-raised);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-lg);
+    opacity: 0;
+    transform: translate(-50%, 8px);
+    pointer-events: none;
+    transition: opacity var(--transition), transform var(--transition);
+}
+.toast.is-on {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
