@@ -1,0 +1,66 @@
+.nav {
+    background: rgba(250,252,248,.86);
+    border-bottom: 1px solid rgba(65,98,75,.10);
+    backdrop-filter: blur(22px) saturate(135%);
+    box-shadow: 0 4px 24px rgba(40,65,47,.035);
+}
+.wordmark-glyph,
+.footer-wordmark-glyph {
+    background: #557d65;
+    color: #fff !important;
+    border-radius: 10px;
+}
+.wordmark-text {
+    color: #263a2e;
+    font-size: 1.08rem;
+    font-weight: 800;
+    letter-spacing: -.055em;
+}
+.nav-link {
+    color: #64766a;
+    font-weight: 650;
+}
+.nav-link:hover {
+    color: #315b43;
+}
+.nav-cta {
+    background: #557d65;
+    border: 1px solid #557d65;
+    color: white;
+    border-radius: 999px;
+    box-shadow: 0 5px 16px rgba(65,105,78,.15);
+}
+.nav-cta:hover {
+    background: #426b53;
+    border-color: #426b53;
+    transform: translateY(-1px);
+}
+@media(max-width:600px) {
+    .nav {
+        padding: .8rem 1rem;
+    }
+    .nav-links {
+        gap: .55rem;
+    }
+    .nav-link {
+        font-size: .7rem;
+    }
+    .nav-cta {
+        padding: .65rem .85rem;
+    }
+}
+[data-theme="dark"] .nav {
+    background: rgba(23,35,29,.88);
+    border-bottom-color: rgba(223,239,224,.12);
+}
+[data-theme="dark"] .wordmark-text,
+[data-theme="dark"] .hero-heading,
+[data-theme="dark"] .tool-title,
+[data-theme="dark"] .craft-heading h2 {
+    color: #edf3eb;
+}
+[data-theme="dark"] .nav-link,
+[data-theme="dark"] .hero-sub,
+[data-theme="dark"] .craft-heading p {
+    color: #bfcec2;
+}

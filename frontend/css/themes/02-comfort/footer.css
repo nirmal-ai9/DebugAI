@@ -1,0 +1,13 @@
+.site-footer {
+    max-width: none;
+    background: #edf3ec;
+    border-top: 1px solid #dfe8dd;
+    color: #637468;
+}
+.footer-wordmark-glyph {
+    background: #557d65;
+}
+[data-theme="dark"] .site-footer {
+    background: #111b15;
+    border-color: #304237;
+}

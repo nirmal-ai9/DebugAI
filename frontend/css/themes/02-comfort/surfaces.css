@@ -1,0 +1,17 @@
+.wizard,
+.result-card,
+.bug-card,
+.summary-strip {
+    border: 1px solid #e3ebe1;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 10px 34px rgba(49,77,55,.055);
+}
+[data-theme="dark"] .workspace,
+[data-theme="dark"] .wizard,
+[data-theme="dark"] .result-card,
+[data-theme="dark"] .bug-card,
+[data-theme="dark"] .summary-strip {
+    background: #1e2b25;
+    border-color: rgba(223,239,224,.13);
+}

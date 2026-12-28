@@ -1,0 +1,8 @@
+.code-window {
+    border: 1px solid #e2eae0;
+    border-radius: 14px;
+    overflow: hidden;
+}
+.code-window-bar {
+    background: #f1f5ef;
+}
