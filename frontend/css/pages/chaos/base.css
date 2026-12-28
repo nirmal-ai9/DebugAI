@@ -1,0 +1,136 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+* {
+    box-sizing: border-box;
+}
+body.chaos-page {
+    min-height: 100vh;
+    margin: 0;
+    color: var(--text);
+    background: var(--bg);
+    font-family: var(--font-ui);
+    overflow-x: hidden;
+}
+.chaos-noise {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: .12;
+    z-index: 0;
+    background-image: radial-gradient(var(--text-faint) .65px,transparent .65px);
+    background-size: 17px 17px;
+}
+.chaos-nav {
+    position: relative;
+    z-index: 1;
+    max-width: 1080px;
+    margin: auto;
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+}
+.chaos-brand {
+    color: var(--text);
+    text-decoration: none;
+    font: 700 .9rem var(--font-code);
+}
+.chaos-brand span,.chaos-footer b {
+    color: var(--accent-green);
+}
+.chaos-brand i {
+    color: var(--text-faint);
+    font-style: normal;
+    font-weight: 400;
+}
+.chaos-exit,.chaos-home {
+    color: var(--text-faint);
+    text-decoration: none;
+    font-size: .78rem;
+}
+.chaos-exit:hover,.chaos-home:hover {
+    color: var(--accent-green);
+}
+.chaos-wrap {
+    position: relative;
+    z-index: 1;
+    width: min(100% - 2rem,780px);
+    margin: 2.5rem auto 0;
+}
+.chaos-status {
+    display: flex;
+    align-items: center;
+    gap: .55rem;
+    color: var(--accent-red);
+    font: 500 .65rem var(--font-code);
+    letter-spacing: .08em;
+}
+.status-light {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent-red);
+    box-shadow: 0 0 12px var(--accent-red);
+    animation: status-pulse 1.3s infinite;
+}
+.status-id {
+    margin-left: auto;
+    color: var(--text-faint);
+}
+@keyframes status-pulse {
+    50% {
+        opacity: .3
+    }
+}
+
+
+/* Active DebugAI Apple palette — keep the story page in sync with the main app. */
+:root,
+html[data-theme="light"] {
+    --bg: #f5f5f7;
+    --surface: #ffffff;
+    --surface-raised: #f0f0f2;
+    --border: #d2d2d7;
+    --border-strong: #b8b8bd;
+    --text: #1d1d1f;
+    --text-dim: #6e6e73;
+    --text-faint: #86868b;
+    --accent-green: #0071e3;
+    --accent-cyan: #2997ff;
+    --accent-amber: #bf8b2e;
+    --accent-red: #d94f4f;
+    --accent-green-soft: rgba(0,113,227,.09);
+    --accent-cyan-soft: rgba(41,151,255,.10);
+    --accent-amber-soft: rgba(191,139,46,.12);
+    --accent-red-soft: rgba(217,79,79,.10);
+}
+html[data-theme="dark"] {
+    --bg: #000000;
+    --surface: #1c1c1e;
+    --surface-raised: #2c2c2e;
+    --border: rgba(255,255,255,.14);
+    --border-strong: rgba(255,255,255,.24);
+    --text: #f5f5f7;
+    --text-dim: #c5c5ca;
+    --text-faint: #98989f;
+    --accent-green: #0a84ff;
+    --accent-cyan: #64b5ff;
+    --accent-amber: #f0c36d;
+    --accent-red: #ff6961;
+    --accent-green-soft: rgba(10,132,255,.14);
+    --accent-cyan-soft: rgba(100,181,255,.12);
+    --accent-amber-soft: rgba(240,195,109,.12);
+    --accent-red-soft: rgba(255,105,97,.12);
+}
+body.chaos-page {
+    background:
+      radial-gradient(ellipse at 82% 0%, rgba(210,226,245,.42), transparent 36rem),
+      radial-gradient(ellipse at 7% 42%, rgba(232,232,236,.55), transparent 32rem),
+      var(--bg);
+}
+html[data-theme="dark"] body.chaos-page {
+    background:
+      radial-gradient(ellipse at 80% 0%, rgba(10,80,150,.18), transparent 36rem),
+      radial-gradient(ellipse at 8% 45%, rgba(75,75,85,.12), transparent 32rem),
+      #000;
+}
