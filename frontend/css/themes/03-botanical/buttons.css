@@ -1,0 +1,22 @@
+.wizard-next,
+.submit-button,
+.apply-fix-button {
+    background: #344d3d;
+    color: #fbf8f0;
+    border-color: #344d3d;
+    box-shadow: 0 8px 20px rgba(52,77,61,.13);
+}
+.wizard-next:hover,
+.submit-button:hover,
+.apply-fix-button:hover {
+    background: #263d30;
+}
+[data-theme="dark"] .hero-primary,
+[data-theme="dark"] .nav-cta,
+[data-theme="dark"] .wizard-next,
+[data-theme="dark"] .submit-button,
+[data-theme="dark"] .apply-fix-button {
+    background: #c3aa7c;
+    border-color: #c3aa7c;
+    color: #1c2820;
+}
