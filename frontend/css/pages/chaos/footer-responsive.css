@@ -1,0 +1,55 @@
+.chaos-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.3rem 0 2rem;
+    border-top: 1px solid var(--border);
+    color: var(--text-faint);
+    font: .62rem var(--font-code);
+}
+@media(max-width:560px) {
+    .chaos-nav {
+        padding: 1rem;
+    }
+    .chaos-wrap {
+        margin-top: 1.5rem;
+    }
+    .chaos-screen {
+        padding-top: 2.5rem;
+    }
+    .court-people {
+        grid-template-columns: 1fr;
+    }
+    .court-person {
+        display: grid;
+        grid-template-columns: 2.3rem 1fr;
+        text-align: left;
+        justify-items: start;
+    }
+    .person-icon {
+        grid-row: span 2;
+        margin: 0;
+    }
+    .court-person small {
+        grid-column: 2;
+    }
+    .plea-actions {
+        grid-template-columns: 1fr;
+    }
+    .union-art {
+        gap: .1rem;
+        padding: 1.1rem .4rem;
+    }
+    .union-sign {
+        padding: .7rem;
+    }
+    .chaos-footer {
+        flex-direction: column;
+    }
+}
+@media(prefers-reduced-motion:reduce) {
+    *,*::before,*::after {
+        animation-duration: .01ms!important;
+        transition-duration: .01ms!important;
+    }
+}

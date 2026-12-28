@@ -1,0 +1,43 @@
+.verdict-stamp {
+    display: inline-block;
+    margin: .5rem 0 1rem;
+    padding: .5rem .9rem;
+    border: 3px double var(--accent-red);
+    color: var(--accent-red);
+    font: 800 1.2rem/1 var(--font-code);
+    text-align: center;
+    transform: rotate(-7deg);
+}
+.verdict-stamp small {
+    font-size: .55rem;
+    letter-spacing: .12em;
+}
+#verdict-title {
+    font-size: clamp(2.5rem,8vw,4.5rem);
+}
+.sentence-card {
+    padding: 1.3rem;
+}
+.sentence-card strong {
+    display: block;
+    margin: .6rem 0;
+    font-size: 1.15rem;
+}
+.sentence-card p {
+    color: var(--text-faint);
+    font-size: .8rem;
+}
+.sentence-duck {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    margin-top: 1rem;
+    padding: .75rem;
+    background: var(--bg);
+    border-radius: 8px;
+    font-size: 2rem;
+}
+.sentence-duck span {
+    color: var(--text-dim);
+    font: italic .8rem var(--font-ui);
+}

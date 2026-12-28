@@ -1,0 +1,94 @@
+.union-board,.courtroom,.sentence-card,.final-console {
+    margin: 2rem 0;
+    border: 1px solid var(--border-strong);
+    border-radius: 13px;
+    background: var(--surface);
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+}
+.union-top,.union-footer,.court-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: .8rem 1rem;
+    color: var(--text-faint);
+    background: var(--surface-raised);
+    font: 500 .62rem var(--font-code);
+    letter-spacing: .06em;
+}
+.union-top {
+    border-bottom: 1px solid var(--border);
+}
+.union-art {
+    min-height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(.2rem,2vw,1rem);
+    padding: 1.5rem;
+    background: linear-gradient(135deg,var(--surface),var(--surface-raised));
+}
+.bug {
+    display: inline-block;
+    font-size: clamp(2rem,6vw,3.4rem);
+    filter: drop-shadow(0 5px 3px rgba(0,0,0,.15));
+}
+.bug-one {
+    transform: rotate(-15deg) translateY(9px);
+}
+.bug-two {
+    transform: translateY(-12px) scale(1.2);
+}
+.bug-three {
+    transform: rotate(13deg) translateY(12px);
+}
+.union-sign {
+    padding: .9rem 1.15rem;
+    border: 2px dashed var(--accent-red);
+    color: var(--accent-red);
+    font: 600 .66rem/1.65 var(--font-code);
+    text-align: center;
+    transform: rotate(-2deg);
+}
+.union-sign b {
+    font-size: .8rem;
+}
+.union-footer {
+    border-top: 1px solid var(--border);
+}
+.chaos-callout {
+    display: flex;
+    align-items: center;
+    gap: .65rem;
+    margin: 1.3rem 0;
+    color: var(--text-dim);
+    font-size: .8rem;
+}
+.chaos-callout span {
+    color: var(--accent-amber);
+}
+.chaos-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    width: 100%;
+    padding: 1rem 1.15rem;
+    border: 1px solid var(--accent-green);
+    border-radius: 9px;
+    background: var(--accent-green);
+    color: #102218;
+    font: 700 .86rem var(--font-ui);
+    cursor: pointer;
+    transition: transform .2s,filter .2s;
+}
+.chaos-button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+}
+.chaos-disclaimer {
+    color: var(--text-faint);
+    font: .62rem var(--font-code);
+    text-align: center;
+    margin: 1rem 0;
+}

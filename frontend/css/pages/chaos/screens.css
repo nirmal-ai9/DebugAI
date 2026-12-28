@@ -1,0 +1,39 @@
+.chaos-screen {
+    padding: clamp(2rem,6vw,4rem) 0 1rem;
+    animation: screen-in .45s ease both;
+}
+.chaos-screen[hidden] {
+    display: none;
+}
+@keyframes screen-in {
+    from {
+        opacity: 0;
+        transform: translateY(12px)
+    }
+    to {
+        opacity: 1;
+        transform: none
+    }
+}
+.chaos-eyebrow,.sentence-label {
+    color: var(--accent-green);
+    font: 500 .68rem var(--font-code);
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+.chaos-screen h1,.chaos-screen h2 {
+    margin: .8rem 0 1rem;
+    font-size: clamp(2.5rem,8vw,5rem);
+    line-height: .99;
+    letter-spacing: -.075em;
+    font-weight: 800;
+}
+.chaos-screen h1 span,.chaos-screen h2 span {
+    color: var(--accent-green);
+}
+.chaos-lead {
+    max-width: 600px;
+    color: var(--text-dim);
+    font-size: 1rem;
+    line-height: 1.75;
+}

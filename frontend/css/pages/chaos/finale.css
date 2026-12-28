@@ -1,0 +1,86 @@
+.final-screen {
+    text-align: center;
+}
+.final-glitch {
+    color: var(--accent-red);
+    font: 800 clamp(5rem,20vw,10rem)/.9 var(--font-code);
+    letter-spacing: -.12em;
+    opacity: .13;
+    margin-bottom: -.3em;
+}
+.final-screen h2 {
+    position: relative;
+    font-size: clamp(2.4rem,8vw,4.8rem);
+}
+.final-screen .chaos-lead {
+    margin: 0 auto;
+}
+.final-console {
+    padding: 1rem 1.15rem;
+    text-align: left;
+    font: .7rem/1.8 var(--font-code);
+}
+.final-console p {
+    margin: .35rem 0;
+    color: var(--text-dim);
+    overflow-wrap: anywhere;
+}
+.final-console p:first-child {
+    color: var(--text);
+}
+.final-console p:first-child span,.console-ok {
+    color: var(--accent-green)!important;
+}
+.console-warn {
+    color: var(--accent-amber)!important;
+}
+.console-error {
+    color: var(--accent-red)!important;
+}
+.console-done {
+    color: var(--accent-cyan)!important;
+}
+.achievement {
+    display: flex;
+    align-items: center;
+    gap: .9rem;
+    padding: 1rem;
+    border: 1px solid var(--accent-amber);
+    border-radius: 10px;
+    background: var(--accent-amber-soft);
+    text-align: left;
+}
+.achievement-icon {
+    font-size: 2.1rem;
+}
+.achievement div {
+    display: grid;
+    gap: .18rem;
+    min-width: 0;
+}
+.achievement small {
+    color: var(--accent-amber);
+    font: 500 .55rem var(--font-code);
+    letter-spacing: .08em;
+}
+.achievement strong {
+    font: 700 .9rem var(--font-code);
+}
+.achievement div span {
+    color: var(--text-faint);
+    font-size: .65rem;
+}
+.achievement-xp {
+    margin-left: auto;
+    color: var(--accent-amber);
+    font: 600 .65rem var(--font-code);
+    white-space: nowrap;
+}
+.final-actions {
+    display: grid;
+    gap: 1rem;
+    margin-top: 1.4rem;
+}
+.final-actions .chaos-button {
+    justify-content: center;
+}

@@ -1,0 +1,88 @@
+#court-title {
+    font-size: clamp(2rem,6vw,3.5rem);
+}
+.courtroom {
+    padding: 0 1rem 1rem;
+}
+.court-top {
+    margin: 0 -1rem;
+    border-bottom: 1px solid var(--border);
+}
+.court-people {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: .7rem;
+    padding: 1.2rem 0;
+}
+.court-person {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: .35rem;
+    padding: 1rem .5rem;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--bg);
+}
+.person-icon {
+    font-size: 2rem;
+    margin-bottom: .2rem;
+}
+.person-role {
+    color: var(--accent-green);
+    font: 500 .56rem var(--font-code);
+    letter-spacing: .07em;
+}
+.court-person strong {
+    font: 600 .78rem var(--font-code);
+}
+.court-person small {
+    color: var(--text-faint);
+    font-size: .65rem;
+    line-height: 1.45;
+}
+.court-transcript {
+    min-height: 82px;
+    padding: 1rem;
+    border-radius: 8px;
+    background: var(--bg);
+    color: var(--text-dim);
+    font: .76rem/1.7 var(--font-code);
+}
+.transcript-label {
+    display: block;
+    margin-bottom: .35rem;
+    color: var(--accent-cyan);
+    font-size: .62rem;
+}
+.court-question {
+    margin: 1.4rem 0 .8rem;
+    font-weight: 700;
+}
+.plea-actions {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: .65rem;
+}
+.plea-button {
+    padding: .85rem .6rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 9px;
+    background: var(--surface);
+    color: var(--text);
+    font: 600 .7rem var(--font-code);
+    cursor: pointer;
+    transition: border-color .2s,transform .2s;
+}
+.plea-button:hover {
+    border-color: var(--accent-green);
+    transform: translateY(-2px);
+}
+.plea-button small {
+    display: block;
+    margin-top: .4rem;
+    color: var(--text-faint);
+    font: .62rem var(--font-ui);
+}
