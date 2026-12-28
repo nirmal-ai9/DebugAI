@@ -1,0 +1,59 @@
+.workspace {
+    background: rgba(255,254,250,.88);
+    border-color: #e3ded2;
+    box-shadow: 0 26px 78px rgba(42,57,45,.085);
+}
+.tool-title {
+    color: #26352e;
+}
+.tool-title::before {
+    color: #ad9160;
+}
+.sample-btn {
+    color: #536858;
+    background: #f0eee6;
+    border-color: #e1dccf;
+}
+.wizard-step-num,
+.wizard-step-tab[aria-selected="true"] .wizard-step-num {
+    background: #e8e7dc;
+    color: #526b58;
+}
+.wizard-step-tab[aria-selected="true"] .wizard-step-name {
+    color: #526b58;
+}
+.wizard-bar span {
+    background: #748b73;
+}
+.wizard-question {
+    color: #2c3b32;
+}
+.wizard-help {
+    color: #81877d;
+}
+.field {
+    background: #fbfaf6;
+    color: #34443a;
+    border-color: #dfdbcf;
+}
+.field:focus {
+    border-color: #9b9b79;
+    box-shadow: 0 0 0 3px rgba(116,135,123,.14);
+}
+[data-theme="dark"] .wizard-head {
+    border-color: rgba(220,222,204,.12);
+}
+[data-theme="dark"] .wizard-question {
+    color: #eeeae0;
+}
+[data-theme="dark"] .wizard-help {
+    color: #aab5a8;
+}
+[data-theme="dark"] .field {
+    background: #18251e;
+    color: #eeeae0;
+    border-color: #435547;
+}
+[data-theme="dark"] .field:focus {
+    border-color: #c3aa7c;
+}

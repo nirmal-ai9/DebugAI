@@ -1,0 +1,75 @@
+.hero-eyebrow {
+    color: #806b46;
+    background: rgba(239,235,223,.82);
+    border-color: #e2d8c3;
+}
+.eyebrow-pulse {
+    background: #ad9160;
+    box-shadow: 0 0 0 5px rgba(173,145,96,.13);
+}
+.hero-version {
+    color: #806b46;
+    background: #f0ebdf;
+    border-color: #e2d8c3;
+}
+.hero-heading {
+    color: #26352e;
+}
+.hero-heading span {
+    color: #657c68;
+    -webkit-text-fill-color: #657c68;
+}
+.hero-manifesto {
+    color: #8c9185;
+}
+.hero-manifesto strong {
+    color: #ad9160;
+}
+.hero-sub {
+    color: #68756b;
+}
+.hero-primary {
+    background: #344d3d;
+    border-color: #344d3d;
+    color: #fbf8f0;
+    box-shadow: 0 9px 22px rgba(52,77,61,.15);
+}
+.hero-primary:hover {
+    background: #263d30;
+    border-color: #263d30;
+}
+.hero-secondary {
+    color: #536858;
+    border-color: #ded9cc;
+    background: rgba(255,254,250,.82);
+}
+.hero-secondary:hover {
+    color: #263d30;
+    border-color: #ad9160;
+}
+.hero::before {
+    background: radial-gradient(ellipse,rgba(184,190,164,.24),transparent 70%);
+}
+[data-theme="dark"] .hero-eyebrow,
+[data-theme="dark"] .hero-version,
+[data-theme="dark"] .sample-btn {
+    background: #29392e;
+    border-color: #435547;
+    color: #c5b18a;
+}
+[data-theme="dark"] .hero-heading span,
+[data-theme="dark"] .craft-heading h2 em {
+    color: #a9bea4;
+    -webkit-text-fill-color: #a9bea4;
+}
+[data-theme="dark"] .hero-manifesto {
+    color: #a3aa9e;
+}
+[data-theme="dark"] .hero-manifesto strong {
+    color: #c5ad7b;
+}
+[data-theme="dark"] .hero-secondary {
+    background: rgba(37,52,42,.8);
+    border-color: #435547;
+    color: #d0d6cb;
+}

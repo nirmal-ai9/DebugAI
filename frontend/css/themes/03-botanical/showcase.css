@@ -1,0 +1,19 @@
+.showcase-image {
+    border-color: rgba(255,254,250,.9);
+    box-shadow: 0 26px 76px rgba(42,57,45,.15);
+}
+.showcase-image img,
+.craft-image img {
+    filter: saturate(.72) contrast(.98);
+}
+.showcase-image-shade {
+    background: linear-gradient(180deg,rgba(20,35,25,.02) 10%,rgba(20,35,25,.12) 46%,rgba(20,35,25,.68) 100%);
+}
+.showcase-caption span,
+.showcase-index {
+    color: #f5f0e5;
+}
+.showcase-index {
+    border-color: rgba(245,240,229,.55);
+    background: rgba(35,51,39,.2);
+}

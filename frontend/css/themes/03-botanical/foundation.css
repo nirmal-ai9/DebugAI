@@ -1,0 +1,45 @@
+:root,
+[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f6f4ee;
+    --surface: #fffefa;
+    --surface-raised: #eeece3;
+    --border: #e4e0d5;
+    --border-strong: #d2cabb;
+    --text: #26352e;
+    --text-dim: #68756b;
+    --text-faint: #92988d;
+    --accent-green: #526b58;
+    --accent-cyan: #74877b;
+    --accent-amber: #ad9160;
+    --accent-red: #ad7568;
+    --accent-green-soft: rgba(82,107,88,.10);
+    --accent-cyan-soft: rgba(116,135,123,.10);
+    --accent-amber-soft: rgba(173,145,96,.13);
+    --accent-red-soft: rgba(173,117,104,.10);
+    --glow-green: 0 14px 38px rgba(49,65,52,.075);
+    --glow-green-sm: 0 0 0 3px rgba(82,107,88,.12);
+    --glow-red: 0 0 0 3px rgba(173,117,104,.12);
+}
+html {
+    background: #f6f4ee;
+}
+body {
+    color: #26352e;
+    background: radial-gradient(ellipse at 82% 0%,rgba(205,211,190,.35),transparent 36rem),radial-gradient(ellipse at 7% 42%,rgba(226,215,191,.24),transparent 32rem),#f6f4ee;
+}
+::selection {
+    background: rgba(173,145,96,.25);
+    color: #26352e;
+}
+:focus-visible {
+    outline-color: #ad9160;
+}
+[data-theme="dark"] body {
+    color: #eeeae0;
+    background: radial-gradient(ellipse at 80% 0%,rgba(93,116,91,.18),transparent 36rem),radial-gradient(ellipse at 8% 45%,rgba(117,96,65,.09),transparent 32rem),#18231d;
+}
+[data-theme="dark"] ::selection {
+    background: rgba(195,170,124,.35);
+    color: #fff;
+}

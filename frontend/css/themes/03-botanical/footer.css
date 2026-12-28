@@ -1,0 +1,17 @@
+.site-footer {
+    background: #eeece3;
+    border-color: #ded9cc;
+    color: #68756b;
+}
+.footer-wordmark-glyph {
+    background: #344d3d;
+}
+[data-theme="dark"] .site-footer {
+    background: #121c16;
+    border-color: #35483a;
+    color: #aab5a8;
+}
+[data-theme="dark"] .footer-wordmark-glyph {
+    background: #c3aa7c;
+    color: #1c2820!important;
+}

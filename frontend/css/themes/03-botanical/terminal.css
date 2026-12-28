@@ -1,0 +1,34 @@
+.terminal {
+    background: rgba(255,254,250,.96);
+    border-color: #e1dccf;
+    color: #35443a;
+    box-shadow: 0 24px 66px rgba(42,57,45,.17);
+}
+.terminal-bar {
+    background: #f0eee6;
+    border-color: #e5e0d5;
+}
+.terminal-bar-label {
+    color: #806b46;
+}
+.terminal-body {
+    color: #45564a;
+}
+[data-theme="dark"] .terminal {
+    background: rgba(29,43,34,.97);
+    border-color: #435547;
+    color: #eeeae0;
+}
+[data-theme="dark"] .terminal-bar,
+[data-theme="dark"] .code-window-bar {
+    background: #29392e;
+}
+[data-theme="dark"] .terminal-bar {
+    border-color: #435547;
+}
+[data-theme="dark"] .terminal-bar-label {
+    color: #c5ad7b;
+}
+[data-theme="dark"] .terminal-body {
+    color: #d6dfd3;
+}

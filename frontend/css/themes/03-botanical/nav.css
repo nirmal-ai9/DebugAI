@@ -1,0 +1,44 @@
+.nav {
+    background: rgba(250,249,244,.88);
+    border-bottom-color: rgba(69,82,66,.13);
+    box-shadow: 0 5px 28px rgba(42,53,43,.045);
+}
+.wordmark-glyph,
+.footer-wordmark-glyph {
+    background: #344d3d;
+    color: #f8f5ec!important;
+}
+.wordmark-text {
+    color: #26352e;
+}
+.nav-link {
+    color: #68756b;
+}
+.nav-link:hover {
+    color: #344d3d;
+}
+.nav-cta {
+    background: #344d3d;
+    border-color: #344d3d;
+    color: #fbf8f0;
+    box-shadow: 0 7px 20px rgba(52,77,61,.14);
+}
+.nav-cta:hover {
+    background: #263d30;
+    border-color: #263d30;
+}
+[data-theme="dark"] .nav {
+    background: rgba(24,35,29,.9);
+    border-bottom-color: rgba(231,224,207,.12);
+}
+[data-theme="dark"] .wordmark-text,
+[data-theme="dark"] .hero-heading,
+[data-theme="dark"] .tool-title,
+[data-theme="dark"] .craft-heading h2 {
+    color: #eeeae0;
+}
+[data-theme="dark"] .nav-link,
+[data-theme="dark"] .hero-sub,
+[data-theme="dark"] .craft-heading p {
+    color: #b7c0b5;
+}
