@@ -1,0 +1,49 @@
+/* Command palette */
+.palette {
+    width: min(34rem, 92vw);
+    margin: 12vh auto 0;
+    padding: 0;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-terminal);
+}
+.palette::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+}
+.palette-input {
+    width: 100%;
+    padding: 0.95rem var(--space-md);
+    font: 500 0.95rem var(--font-code);
+    color: var(--text);
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid var(--border);
+    outline: none;
+}
+.palette-list {
+    max-height: 20rem;
+    margin: 0;
+    padding: var(--space-xs);
+    overflow: auto;
+    list-style: none;
+}
+.palette-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.6rem var(--space-sm);
+    font-size: 0.9rem;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+}
+.palette-item[aria-selected="true"] {
+    background: var(--accent-green-soft);
+    color: var(--accent-green);
+}
+.palette-empty {
+    padding: var(--space-sm);
+    font-size: 0.85rem;
+    color: var(--text-faint);
+}
