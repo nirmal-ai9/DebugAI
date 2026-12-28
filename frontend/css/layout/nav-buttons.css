@@ -1,0 +1,38 @@
+/* Upgrade layer: badges, diff, history, palette, toast */
+/* Nav buttons */
+.nav-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0;
+    border: 0;
+    background: none;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+}
+.nav-btn kbd,.palette-item kbd {
+    padding: 0.1rem 0.4rem;
+    font: 500 0.65rem var(--font-code);
+    color: var(--text-faint);
+    background: var(--surface-raised);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+}
+.nav-count {
+    min-width: 1.1rem;
+    padding: 0 0.3rem;
+    font: 600 0.65rem/1.1rem var(--font-code);
+    text-align: center;
+    color: var(--bg);
+    background: var(--accent-green);
+    border-radius: 999px;
+}
+.nav-count[hidden] {
+    display: none;
+}
+@media (max-width: 700px) {
+    .nav-btn kbd {
+        display: none;
+    }
+}
