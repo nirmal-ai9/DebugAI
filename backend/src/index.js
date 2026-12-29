@@ -42,7 +42,11 @@ function buildSchema() {
   };
 }
 
-const MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
+// Tried in order. The second is a backup if the first fails or returns bad JSON.
+const MODELS = [
+  "@cf/openai/gpt-oss-120b",
+  "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+];
 
 const LIMITS = {
   requirements: 4000,
@@ -53,7 +57,8 @@ const LIMITS = {
 const CHUNK_CHARS = 30000;
 const OVERLAP_LINES = 30;
 const MAX_FILENAME = 255;
-const SECTION_MAX_TOKENS = 4096;
+const SECTION_MAX_TOKENS = 12000;
+const FALLBACK_MAX_TOKENS = 4096;
 const MAX_FIX_LINES = 40;
 const MAX_BUGS_PER_CHUNK = 8;
 const MAX_BUGS_TOTAL = 15;
@@ -196,9 +201,12 @@ async function analyseChunk(
   env,
   { requirements, error, filename, chunk, totalLines, partial }
 ) {
-  const aiResponse = await env.AI.run(MODEL, {
-    messages: [
-      { role: "system", content: SECTION_PROMPT },
+  const messages = [
+      {
+        role: "system",
+        // Spell out the shape too, in case a model doesn't enforce the schema.
+        content: `${SECTION_PROMPT}\nReply with only a JSON object matching this schema:\n${JSON.stringify(buildSchema())}`
+      },
       {
         role: "user",
         content: [
@@ -210,25 +218,39 @@ async function analyseChunk(
           `<console_error>\n${error?.trim() || "none"}\n</console_error>`
         ].join("\n\n")
       }
-    ],
-    response_format: {
-      type: "json_schema",
-      json_schema: buildSchema()
-    },
-    max_tokens: SECTION_MAX_TOKENS,
-    temperature: 0.1
-  });
+  ];
 
-  const parsed = parseAiResult(aiResponse);
+  let lastError = null;
 
-  if (!parsed) {
-    console.error(
-      "unparseable:",
-      JSON.stringify(aiResponse).slice(0, 500)
-    );
+  for (const [index, model] of MODELS.entries()) {
+    try {
+      const aiResponse = await env.AI.run(model, {
+        messages,
+        response_format: {
+          type: "json_schema",
+          json_schema: buildSchema()
+        },
+        max_tokens: index === 0 ? SECTION_MAX_TOKENS : FALLBACK_MAX_TOKENS,
+        temperature: 0.1
+      });
+
+      const parsed = parseAiResult(aiResponse);
+      if (parsed) return parsed;
+
+      console.error(
+        "unparseable:",
+        model,
+        JSON.stringify(aiResponse).slice(0, 500)
+      );
+      lastError = null;
+    } catch (error) {
+      console.error("model failed:", model, error);
+      lastError = error;
+    }
   }
 
-  return parsed;
+  if (lastError) throw lastError;
+  return null;
 }
 
 const MAX_HINT_DISTANCE = 200;
