@@ -12,7 +12,6 @@
     { label: "Clear the form", tag: "tool", run: () => { fill({ requirements: "", code: "", error: "" }); window.DebugAI.goToStep(0, { focus: false }); } },
     { label: "Open history", tag: "view", run: history.show },
     { label: "Toggle light / dark theme", tag: "view", run: click("#theme-toggle-btn") },
-    { label: "Toggle matrix rain", tag: "view", run: click("#rain-toggle-btn") },
     { label: "Copy fixed code", tag: "result", needsResult: true, run: click(".apply-fix-actions .apply-fix-button:not(.download-fix-button):not(.export-md-button)") },
     { label: "Download fixed file", tag: "result", needsResult: true, run: () => { const b = $(".download-fix-button"); if (b && !b.hidden) b.click(); } },
     { label: "Export Markdown report", tag: "result", needsResult: true, run: exportReport },
