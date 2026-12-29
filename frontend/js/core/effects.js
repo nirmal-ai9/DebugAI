@@ -65,6 +65,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const toggleBtn = document.getElementById("rain-toggle-btn");
 
     if (!canvas) return;
+    // A theme can hide the rain; don't keep animating an invisible canvas.
+    if (getComputedStyle(canvas).display === "none") return;
 
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduceMotion) {
