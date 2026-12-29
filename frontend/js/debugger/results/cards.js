@@ -94,7 +94,9 @@ function showResult(data, { restored = false } = {}) {
     } else {
       // Never guess a position: a misplaced fix would corrupt the file.
       currentFixCode = bugs.flatMap(b => b.unplaced ?? []).map(u => u.code).join("\n\n");
-      fixExplanation.textContent = "Couldn't safely place the fixes in your file. Apply the snippets by hand.";
+      fixExplanation.textContent = currentFixCode
+        ? "Couldn't safely place the fixes in your file. Apply the snippets by hand."
+        : "No automatic edit was suggested. Follow the explanation above.";
     }
   }
 
