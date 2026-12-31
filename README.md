@@ -1,7 +1,7 @@
 <div align="center">
 
 # DebugAI
-
+ 
 **Find the mismatch, not just the error.**
 
 An AI-powered debugging tool that compares what your code should do, what it actually does, and what the console reports — then helps you review a targeted fix.
